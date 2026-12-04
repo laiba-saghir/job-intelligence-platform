@@ -14,8 +14,11 @@ __pycache__/
 *.db
 *.sqlite3
 
-# Environment Variables
+# Environment Variables and secrets
 .env
+.env.*
+!.env.example
+*.pem
 
 # IDE
 .vscode/
